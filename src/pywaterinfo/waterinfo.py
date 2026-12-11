@@ -29,7 +29,7 @@ other KIWIS-python clients:
 
 
 VMM_BASE = "https://download.waterinfo.be/tsmdownload/KiWIS/KiWIS"
-VMM_AUTH = "http://download.waterinfo.be/kiwis-auth/token"
+VMM_AUTH = "https://download.waterinfo.be/kiwis-auth/token"
 HIC_BASE = "https://hicws.vlaanderen.be/KiWIS/KiWIS"
 HIC_AUTH = "https://hicwsauth.vlaanderen.be/auth"
 VMM_GRID_BASE = "https://hydro.vmm.be/grid/kiwis/KiWIS"
